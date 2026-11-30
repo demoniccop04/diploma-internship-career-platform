@@ -14,7 +14,7 @@ ORDER BY matched * 1.0 / required DESC, i.title;
 
 -- Прецедент: Жетіспейтін дағдыларды көру
 SELECT k.name FROM internship_skills r JOIN skills k ON k.id = r.skill_id
-WHERE r.internship_id = 2 AND NOT EXISTS
+WHERE r.internship_id = 1 AND NOT EXISTS
     (SELECT 1 FROM student_skills ss WHERE ss.student_id = 1 AND ss.skill_id = r.skill_id)
 ORDER BY k.name;
 

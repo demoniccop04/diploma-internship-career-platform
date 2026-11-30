@@ -37,7 +37,8 @@ INSERT INTO skills VALUES
     (2, 'JavaScript'),
     (3, 'Pandas'),
     (4, 'Pytest'),
-    (5, 'SQL');
+    (5, 'SQL'),
+    (6, 'FastAPI');
 
 CREATE TABLE student_skills (
     student_id INTEGER NOT NULL REFERENCES students(id),
@@ -48,7 +49,7 @@ CREATE TABLE student_skills (
 
 INSERT INTO student_skills VALUES
     (1, 1, 3),
-    (1, 2, 2),
+    (1, 5, 2),
     (2, 2, 3),
     (2, 3, 2),
     (3, 3, 3),
@@ -91,7 +92,7 @@ CREATE TABLE internship_skills (
 
 INSERT INTO internship_skills VALUES
     (1, 1),
-    (1, 3),
+    (1, 5),
     (2, 2),
     (2, 4),
     (3, 3),
@@ -99,7 +100,8 @@ INSERT INTO internship_skills VALUES
     (4, 4),
     (4, 1),
     (5, 5),
-    (5, 2);
+    (5, 2),
+    (1, 6);
 
 CREATE TABLE trajectories (
     id INTEGER PRIMARY KEY,
