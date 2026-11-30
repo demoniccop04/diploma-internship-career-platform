@@ -71,6 +71,20 @@
 
 ![Container](diagrams/05-c4-container.png)
 
+### 7. Интерфейс
+
+«Жеке кәсіби траектория құру» сценарийі сегіз негізгі экраннан тұрады. Сәйкес стажировка табылмаған жағдайда тағы екі экран арқылы даму жоспарына өтуге болады.
+
+[Figma прототипін ашу](https://www.figma.com/proto/nAJKq83HErwDT6spbQeoqq?node-id=1-11&scaling=min-zoom&starting-point-node-id=1%3A11) · [Өңделетін Figma Design файлы](https://www.figma.com/design/nAJKq83HErwDT6spbQeoqq) · [PNG экрандары](diagrams/ui)
+
+Дизайн жүйесінде Inter қарпі, жасыл негізгі түс (`#075D56`), ашық фон (`#ECF3F2`) және қайта қолданылатын батырма, енгізу өрісі мен карточка компоненттері бар.
+
+![Кіру экраны](diagrams/ui/01-login.png)
+
+### 8. Сапа
+
+[13 тест-кейс](docs/tests.md) · [Strategy, STRIDE және өнімділік талаптары](docs/quality.md) · [Python коды](code/matching.py)
+
 ## Әдістердің жобалық мағынасы
 
 | Класс | Әдіс | Міндеті |
@@ -93,5 +107,13 @@ diagrams/
   03-activity.png
   04-sequence.drawio
   04-sequence.png
+  05-er.drawio / 05-er.png
+  05-c4-context.drawio / 05-c4-context.png
+  05-c4-container.drawio / 05-c4-container.png
+  ui/   (Figma экрандарының PNG нұсқалары)
+db/     (SQLite схемасы және сұраулар)
+code/   (Strategy үлгісі)
+docs/   (тест-кейстер және сапа талаптары)
+prototype.txt
 src/  (кейінгі бағдарлама коды)
 ```
