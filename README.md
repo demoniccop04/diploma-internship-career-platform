@@ -35,27 +35,27 @@
 
 ## Диаграммалар
 
-Өңделетін `.drawio` файлдары мен README-де көрсетілетін `.png` суреттері [`docs/diagrams`](docs/diagrams) қалтасында.
+Өңделетін `.drawio` файлдары мен README-де көрсетілетін `.png` суреттері [`diagrams`](diagrams) қалтасында.
 
 ### 1. Use Case
 
-Диплом тақырыбына арналған Use Case диаграммасы кейін қосылады.
+![Use Case](diagrams/01-usecase.png)
 
 ### 2. Class
 
-Диплом тақырыбына арналған Class диаграммасы кейін қосылады.
+![Class](diagrams/02-class.png)
 
 ### 3. Activity: жеке кәсіби траектория құру
 
 Алғышарт: студент жүйеге кірген. Студент профильге дағдылары мен мақсатын енгізеді. Жүйе деректің толықтығын тексеріп, дағдыларды стажировка талаптарымен салыстырады, сәйкес ұсыныстарды және даму қадамдарын құрады. Сәйкес стажировка табылмаса да, даму қадамдары ұсынылады.
 
-![Жеке кәсіби траектория құру Activity диаграммасы](docs/diagrams/03-activity.png)
+![Жеке кәсіби траектория құру Activity диаграммасы](diagrams/03-activity.png)
 
 ### 4. Sequence: жеке кәсіби траектория құру
 
 Бұл диаграмма сол прецедентті сипаттайды. Нысандар: `:StudentProfile`, `:TrajectoryService`, `:InternshipCatalog`, `:CareerTrajectory`. Тұтас көрсеткі — әдіс шақыруы, пунктир көрсеткі — жауап. Әдістер мен параметрлер нөмірленіп жазылған.
 
-![Жеке кәсіби траектория құру Sequence диаграммасы](docs/diagrams/04-sequence.png)
+![Жеке кәсіби траектория құру Sequence диаграммасы](diagrams/04-sequence.png)
 
 ## Әдістердің жобалық мағынасы
 
@@ -72,7 +72,9 @@
 
 ```text
 README.md
-docs/diagrams/
+diagrams/
+  01-usecase.drawio / 01-usecase.png
+  02-class.drawio / 02-class.png
   03-activity.drawio
   03-activity.png
   04-sequence.drawio
