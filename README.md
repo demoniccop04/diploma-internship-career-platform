@@ -77,7 +77,7 @@
 
 [Figma прототипін ашу](https://www.figma.com/proto/nAJKq83HErwDT6spbQeoqq?node-id=1-11&scaling=min-zoom&starting-point-node-id=1%3A11) · [Өңделетін Figma Design файлы](https://www.figma.com/design/nAJKq83HErwDT6spbQeoqq) · [PNG экрандары](diagrams/ui)
 
-Дизайн жүйесінде Inter қарпі, жасыл негізгі түс (`#075D56`), ашық фон (`#ECF3F2`) және қайта қолданылатын батырма, енгізу өрісі мен карточка компоненттері бар.
+Бөлек «Дизайн жүйесі» бетінде алты түс пен олардың HEX кодтары, Inter қаріп үлгілері, батырма, енгізу өрісі және карточка көрсетілген. [Figma-дағы дизайн жүйесі](https://www.figma.com/design/nAJKq83HErwDT6spbQeoqq?node-id=9-2)
 
 ![Кіру экраны](diagrams/ui/01-login.png)
 
